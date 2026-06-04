@@ -1,0 +1,2032 @@
+[
+  {
+    "input": " A store had 27 coloring books in stock. They ended up putting them on sale and getting rid of 6 of them. The put the ones they still had onto shelves with 7 on each shelf. How many shelves did they use? ",
+    "output_program": "answer=((27.0-6.0)/7.0)\nprint(answer)",
+    "output_answer": "3",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Paige was unboxing some of her old winter clothes. She found 6 boxes of clothing and inside each box there were 5 scarves and 5 mittens. How many pieces of winter clothing did Paige have total? ",
+    "output_program": "answer=(6.0*(5.0+5.0))\nprint(answer)",
+    "output_answer": "60",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A toy store had 6 giant stuffed bears in stock when they got another shipment with 18 bears in it. The put the bears onto shelves with 6 on each shelf. How many shelves did they use? ",
+    "output_program": "answer=((6.0+18.0)/6.0)\nprint(answer)",
+    "output_answer": "4",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " The schools debate team had 26 boys and 46 girls on it. If they were split into groups of 9 how many groups could they make? ",
+    "output_program": "answer=((26.0+46.0)/9.0)\nprint(answer)",
+    "output_answer": "8",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A toy store had 5 giant stuffed bears in stock when they got another shipment with 7 bears in it. The put the bears onto shelves with 6 on each shelf. How many shelves did they use? ",
+    "output_program": "answer=((5.0+7.0)/6.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Frank had 11 dollars. At the store he spent $3 on a new game. If he got another 14 dollars for his allowance, how much money does he have now? ",
+    "output_program": "answer=((11.0+14.0)-3.0)\nprint(answer)",
+    "output_answer": "22",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A pet store had 56 puppies. In one day they sold 24 of them and put the rest into cages with 4 in each cage. How many cages did they use? ",
+    "output_program": "answer=((56.0-24.0)/4.0)\nprint(answer)",
+    "output_answer": "8",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " For Halloween Bianca received 78 pieces of candy. She ate 30 pieces then placed the rest into piles with 8 in each pile. How many piles could she make? ",
+    "output_program": "answer=((78.0-30.0)/8.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " The school cafeteria ordered 43 red apples and 32 green apples for students lunches. But, if only 2 students wanted fruit, how many extra did the cafeteria end up with? ",
+    "output_program": "answer=((43.0+32.0)-2.0)\nprint(answer)",
+    "output_answer": "73",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Ned was helping the cafeteria workers pick up lunch trays, but he could only carry 5 trays at a time. If he had to pick up 5 trays from one table and 5 trays from another, how many trips will he make? ",
+    "output_program": "answer=((5.0+5.0)/5.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A waiter had 22 customers in his section. If 14 of them left and the rest of his tables had 4 people at each table, how many tables did he have? ",
+    "output_program": "answer=((22.0-14.0)/4.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Katie had 11 songs on her mp3 player. If she deleted 7 old songs from it and then added 24 new songs, how many songs does she have on her mp3 player? ",
+    "output_program": "answer=((11.0+24.0)-7.0)\nprint(answer)",
+    "output_answer": "28",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " For Halloween Katie and her sister combined the candy they received. Katie had 10 pieces of candy while her sister had 6. If they ate 9 pieces the first night, how many pieces do they have left? ",
+    "output_program": "answer=((10.0+6.0)-9.0)\nprint(answer)",
+    "output_answer": "7",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Tom bought 12 boxes of chocolate candy and gave 7 to his little brother. If each box has 6 pieces inside it, how many pieces did Tom still have? ",
+    "output_program": "answer=(6.0*(12.0-7.0))\nprint(answer)",
+    "output_answer": "30",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A pet shelter had 3 puppies when another 3 were brought in. If 3 puppies a day are adopted, how long would it take for all of them to be adopted? ",
+    "output_program": "answer=((3.0+3.0)/3.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Billy was putting his spare change into piles. He had 2 piles of quarters and 3 piles of dimes. If each pile had 4 coins in it, how many coins did he have total? ",
+    "output_program": "answer=(4.0*(2.0+3.0))\nprint(answer)",
+    "output_answer": "20",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " For Halloween Debby and her sister combined the candy they received. Debby had 32 pieces of candy while her sister had 42. If they ate 35 pieces the first night, how many pieces do they have left? ",
+    "output_program": "answer=((32.0+42.0)-35.0)\nprint(answer)",
+    "output_answer": "39",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " The cafeteria had 47 apples. For lunch they handed out 27 to students and decided to use the rest to make pies. If each pie takes 4 apples, how many pies could they make? ",
+    "output_program": "answer=((47.0-27.0)/4.0)\nprint(answer)",
+    "output_answer": "5",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Megan baked 68 cupcakes for her school's bake sale. If her brother, Todd, ate 32 of them how many packages could she make if she put 6 cupcake in each package? ",
+    "output_program": "answer=((68.0-32.0)/6.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " For Halloween Haley scored 33 pieces of candy. She ate 17 pieces the first night and then her sister gave her 19 more pieces. How many pieces of candy does Haley have now? ",
+    "output_program": "answer=((33.0+19.0)-17.0)\nprint(answer)",
+    "output_answer": "35",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A waiter had 14 customers to wait on. If 3 customers left and he got another 39 customers, how many customers would he have? ",
+    "output_program": "answer=((14.0+39.0)-3.0)\nprint(answer)",
+    "output_answer": "50",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Haley and her mom were picking carrots from their garden. Haley picked 39 and her mother picked 38. If only 64 of the carrots were good, how many bad carrots did they have? ",
+    "output_program": "answer=((39.0+38.0)-64.0)\nprint(answer)",
+    "output_answer": "13",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Sam was collecting cans for recycling. On Saturday he filled 4 bags up and on Sunday he filled 3 more bags. If each bag had 6 cans in it, how many cans did he pick up total? ",
+    "output_program": "answer=(6.0*(4.0+3.0))\nprint(answer)",
+    "output_answer": "42",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Adam earned 9 dollars for each lawn he mowed. If he had 12 lawns to mow, but forgot to mow 8 of them, how much money did he actually earn? ",
+    "output_program": "answer=(9.0*(12.0-8.0))\nprint(answer)",
+    "output_answer": "36",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A company invited 18 people to a luncheon, but 12 of them didn't show up. If the tables they had held 3 people each, how many tables do they need? ",
+    "output_program": "answer=((18.0-12.0)/3.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Ned was trying to expand his game collection. He bought 50 games from a friend and bought 27 more at a garage sale. If 74 of the games didn't work, how many good games did he end up with? ",
+    "output_program": "answer=((50.0+27.0)-74.0)\nprint(answer)",
+    "output_answer": "3",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " For a birthday party Tom bought 4 regular sodas and 52 diet sodas. If his fridge would only hold 7 on each shelf, how many shelves would he fill up? ",
+    "output_program": "answer=((4.0+52.0)/7.0)\nprint(answer)",
+    "output_answer": "8",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Ned had to wash 9 short sleeve shirts and 21 long sleeve shirts before school. If he had only washed 29 of them by the time school started, how many did he not wash? ",
+    "output_program": "answer=((9.0+21.0)-29.0)\nprint(answer)",
+    "output_answer": "1",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Paul made 3 dollars mowing lawns and 3 dollars weed eating. If he only spent 3 dollar a week, how long would the money last him? ",
+    "output_program": "answer=((3.0+3.0)/3.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A store had 86 coloring books in stock. They ended up putting them on sale and getting rid of 37 of them. The put the ones they still had onto shelves with 7 on each shelf. How many shelves did they use? ",
+    "output_program": "answer=((86.0-37.0)/7.0)\nprint(answer)",
+    "output_answer": "7",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " John was organizing his baseball cards in a binder with 3 on each page. If he had 8 new cards and 16 old cards to put in the binder, how many pages would he use? ",
+    "output_program": "answer=((8.0+16.0)/3.0)\nprint(answer)",
+    "output_answer": "8",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Janet was playing a video game and had 47 lives. In a hard part of the game she lost 23 lives. If she got 46 more lives in the next level, how many lives would she have? ",
+    "output_program": "answer=((47.0+46.0)-23.0)\nprint(answer)",
+    "output_answer": "70",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Paige's team won their dodgeball game and scored 41 points total. If Paige scored 11 of the points and everyone else scored 6 points each, how many players were on her team? ",
+    "output_program": "answer=((41.0-11.0)/6.0)\nprint(answer)",
+    "output_answer": "5",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Henry was helping the cafeteria workers pick up lunch trays, but he could only carry 9 trays at a time. If he had to pick up 29 trays from one table and 52 trays from another, how many trips will he make? ",
+    "output_program": "answer=((29.0+52.0)/9.0)\nprint(answer)",
+    "output_answer": "9",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At the fair there were 7 people in line for the bumper cars. If 4 of them got tired of waiting and left and 8 more got in line, how many people would be in line? ",
+    "output_program": "answer=((7.0+8.0)-4.0)\nprint(answer)",
+    "output_answer": "11",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Chloe was playing a video game where she scores 9 points for each treasure she finds. If she found 6 treasures on the first level and 3 on the second, what would her score be? ",
+    "output_program": "answer=(9.0*(6.0+3.0))\nprint(answer)",
+    "output_answer": "81",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Roger had 68 dollars. If he spent 47 bucks on a new game, how many 7 dollar toys could he buy with the money he had left? ",
+    "output_program": "answer=((68.0-47.0)/7.0)\nprint(answer)",
+    "output_answer": "3",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A new building needed 14 windows. The builder had already installed 8 of them. If it takes 8 hours to install each window, how long will it take him to install the rest? ",
+    "output_program": "answer=(8.0*(14.0-8.0))\nprint(answer)",
+    "output_answer": "48",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A waiter had 33 customers to wait on. If 31 customers left and he got another 26 customers, how many customers would he have? ",
+    "output_program": "answer=((33.0+26.0)-31.0)\nprint(answer)",
+    "output_answer": "28",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Tom had 5 books. If he sold 4 of them and used the money he earned to buy 38 new books, how many books would Tom have? ",
+    "output_program": "answer=((5.0+38.0)-4.0)\nprint(answer)",
+    "output_answer": "39",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " There are 65 students trying out for the school's trivia teams. If 17 of them didn't get picked for the team and the rest were put into 8 groups, how many students would be in each group? ",
+    "output_program": "answer=((65.0-17.0)/8.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Debby's class is going on a field trip to the zoo. If each van can hold 9 people and there are 40 students and 14 adults going, how many vans will they need? ",
+    "output_program": "answer=((40.0+14.0)/9.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " While shopping for music online, Isabel bought 4 country albums and 5 pop albums. Each album came with a lyric sheet and had 8 songs. How many songs did Isabel buy total? ",
+    "output_program": "answer=(8.0*(4.0+5.0))\nprint(answer)",
+    "output_answer": "72",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A painter needed to paint 12 rooms in a building. Each room takes 7 hours to paint. If he already painted 5 rooms, how much longer will he take to paint the rest? ",
+    "output_program": "answer=(7.0*(12.0-5.0))\nprint(answer)",
+    "output_answer": "49",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Olivia uploaded 5 pictures from her phone and 35 from her camera to facebook. If she sorted the pics into 8 different albums with the same amount of pics in each album, how many pictures were in each of the albums? ",
+    "output_program": "answer=((5.0+35.0)/8.0)\nprint(answer)",
+    "output_answer": "5",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Oliver had 11 socks. If he threw away 4 old ones that didn't fit and bought 26 new ones, how many socks would he have? ",
+    "output_program": "answer=((11.0+26.0)-4.0)\nprint(answer)",
+    "output_answer": "33",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Henry had 11 dollars. For his birthday he got 18 more dollars but spent 10 on a new game. How much money does he have now? ",
+    "output_program": "answer=((11.0+18.0)-10.0)\nprint(answer)",
+    "output_answer": "19",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Isabel was selling her necklaces at a garage sale. She sold 3 bead necklaces and 3 gem stone necklaces. If each necklace cost 6 dollars, how much money did she earn? ",
+    "output_program": "answer=(6.0*(3.0+3.0))\nprint(answer)",
+    "output_answer": "36",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " April's discount flowers was having a sale where each rose was 7 dollars. If April started with 9 roses and had 4 roses left, how much money did she earn? ",
+    "output_program": "answer=(7.0*(9.0-4.0))\nprint(answer)",
+    "output_answer": "35",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A trivia team had 9 members total, but during a game 3 members didn't show up. If each member that did show up scored 2 points, how many points were scored total? ",
+    "output_program": "answer=(2.0*(9.0-3.0))\nprint(answer)",
+    "output_answer": "12",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At the fair there were 31 people in line for the bumper cars. If 25 of them got tired of waiting and left and 25 more got in line, how many people would be in line? ",
+    "output_program": "answer=((31.0+25.0)-25.0)\nprint(answer)",
+    "output_answer": "31",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Maria was making baggies of cookies with 3 cookies in each bag. If she had 2 chocolate chip cookies and 16 oatmeal cookies, how many baggies could she make? ",
+    "output_program": "answer=((2.0+16.0)/3.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Kaleb had 10 video games but 8 of them weren't working. If he wanted to sell the working games for $6 each, how much money could he earn? ",
+    "output_program": "answer=(6.0*(10.0-8.0))\nprint(answer)",
+    "output_answer": "12",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Kaleb had 12 dollars. If he spent 8 bucks on a new game, how many 2 dollar toys could he buy with the money he had left? ",
+    "output_program": "answer=((12.0-8.0)/2.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Jerry is at the library helping put away books. There are 34 book to put away total but a librarian takes 7 of them and leaves Jerry with the rest. If he can fit 3 books on a shelf, how many shelves will he need? ",
+    "output_program": "answer=((34.0-7.0)/3.0)\nprint(answer)",
+    "output_answer": "9",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At the fair there were 12 people in line for the bumper cars. If 10 of them got tired of waiting and left and 15 more got in line, how many people would be in line? ",
+    "output_program": "answer=((12.0+15.0)-10.0)\nprint(answer)",
+    "output_answer": "17",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Rachel bought two coloring books. One had 23 pictures and the other had 32. After one week she had already colored 44 of the pictures. How many pictures does she still have to color? ",
+    "output_program": "answer=((23.0+32.0)-44.0)\nprint(answer)",
+    "output_answer": "11",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Jerry had 7 action figures, but needed 16 total for a complete collection. If each one costs $8, how much money would he need to finish his collection? ",
+    "output_program": "answer=(8.0*(16.0-7.0))\nprint(answer)",
+    "output_answer": "72",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " There were 39 girls and 4 boys trying out for the schools basketball team. If only 26 of them got called back, how many students didn't make the cut? ",
+    "output_program": "answer=((39.0+4.0)-26.0)\nprint(answer)",
+    "output_answer": "17",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Mike made 14 dollars mowing lawns and 26 dollars weed eating. If he only spent 5 dollar a week, how long would the money last him? ",
+    "output_program": "answer=((14.0+26.0)/5.0)\nprint(answer)",
+    "output_answer": "8",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " For homework Amy had 18 math problems and 6 spelling problems. If she can finish 4 problems in an hour how long will it take her to finish all the problems? ",
+    "output_program": "answer=((18.0+6.0)/4.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " There were 8 friends playing a video game online when 3 players quit. If each player left had 3 lives, how many lives did they have total? ",
+    "output_program": "answer=(3.0*(8.0-3.0))\nprint(answer)",
+    "output_answer": "15",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Chloe was organizing her book case making sure each of the shelves had exactly 6 books on it. If she had 5 shelves of mystery books and 4 shelves of picture books, how many books did she have total? ",
+    "output_program": "answer=(6.0*(5.0+4.0))\nprint(answer)",
+    "output_answer": "54",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Zoe bought two coloring books. One had 44 pictures and the other had 44. After one week she had already colored 20 of the pictures. How many pictures does she still have to color? ",
+    "output_program": "answer=((44.0+44.0)-20.0)\nprint(answer)",
+    "output_answer": "68",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Frank made 5 dollars mowing lawns and 58 dollars weed eating. If he only spent 7 dollar a week, how long would the money last him? ",
+    "output_program": "answer=((5.0+58.0)/7.0)\nprint(answer)",
+    "output_answer": "9",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A company invited 45 people to a luncheon, but 35 of them didn't show up. If the tables they had held 2 people each, how many tables do they need? ",
+    "output_program": "answer=((45.0-35.0)/2.0)\nprint(answer)",
+    "output_answer": "5",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Mike made 69 dollars mowing lawns over the summer. If he spent 24 dollars buying new mower blades, how many 5 dollar games could he buy with the money he had left? ",
+    "output_program": "answer=((69.0-24.0)/5.0)\nprint(answer)",
+    "output_answer": "9",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " For the school bake sale Katie made pastries. She baked 7 cupcakes and 5 cookies. After the sale she had 8 to take back home. How many pastries did she sell? ",
+    "output_program": "answer=((7.0+5.0)-8.0)\nprint(answer)",
+    "output_answer": "4",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Megan was organizing her book case making sure each of the shelves had exactly 7 books on it. If she had 8 shelves of mystery books and 2 shelves of picture books, how many books did she have total? ",
+    "output_program": "answer=(7.0*(8.0+2.0))\nprint(answer)",
+    "output_answer": "70",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " While shopping for music online, Zoe bought 3 country albums and 5 pop albums. Each album came with a lyric sheet and had 3 songs. How many songs did Zoe buy total? ",
+    "output_program": "answer=(3.0*(3.0+5.0))\nprint(answer)",
+    "output_answer": "24",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Each chocolate bar in a box cost $6. If a box had 13 bars total and Zoe sold all but 6 bars, how much money would she have made? ",
+    "output_program": "answer=(6.0*(13.0-6.0))\nprint(answer)",
+    "output_answer": "42",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " April's discount flowers was having a sale where each flower was 6 dollars. If Maria bought 7 roses and 3 daisies, how much did she spend? ",
+    "output_program": "answer=(6.0*(7.0+3.0))\nprint(answer)",
+    "output_answer": "60",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A trivia team had 15 members total, but during a game 6 members didn't show up. If each member that did show up scored 3 points, how many points were scored total? ",
+    "output_program": "answer=(3.0*(15.0-6.0))\nprint(answer)",
+    "output_answer": "27",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At the town carnival Billy rode the ferris wheel 7 times and the bumper cars 3 times. If each ride cost 5 tickets, how many tickets did he use? ",
+    "output_program": "answer=(5.0*(7.0+3.0))\nprint(answer)",
+    "output_answer": "50",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Gwen was organizing her book case making sure each of the shelves had exactly 4 books on it. If she had 5 shelves of mystery books and 3 shelves of picture books, how many books did she have total? ",
+    "output_program": "answer=(4.0*(5.0+3.0))\nprint(answer)",
+    "output_answer": "32",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A florist had 37 roses. If she sold 16 of them and then later picked 19 more, how many roses would she have? ",
+    "output_program": "answer=((37.0+19.0)-16.0)\nprint(answer)",
+    "output_answer": "40",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Lana's favorite band was holding a concert where tickets were 6 dollars each. Lana bought 8 tickets for herself and her friends and 2 extra tickets in case anyone else wanted to go. How much did she spend? ",
+    "output_program": "answer=(6.0*(8.0+2.0))\nprint(answer)",
+    "output_answer": "60",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A book store had 4 books in the bargin bin. If they sold 3 books, but then put 10 more in the bin, how many books would be in the bin? ",
+    "output_program": "answer=((4.0+10.0)-3.0)\nprint(answer)",
+    "output_answer": "11",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " While on vacation, Debby took 24 pictures at the zoo and 12 at the museum. If she later deleted 14 of the pictures, how many pictures from her vacation did she still have? ",
+    "output_program": "answer=((24.0+12.0)-14.0)\nprint(answer)",
+    "output_answer": "22",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " John had 5 dollars. At the store he spent $2 on a new game. If he got another 26 dollars for his allowance, how much money does he have now? ",
+    "output_program": "answer=((5.0+26.0)-2.0)\nprint(answer)",
+    "output_answer": "29",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A pet store had 38 siamese cats and 25 house cats. During a sale they sold 45 cats. How many cats do they have left? ",
+    "output_program": "answer=((38.0+25.0)-45.0)\nprint(answer)",
+    "output_answer": "18",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " The school cafeteria ordered 33 red apples and 23 green apples for students lunches. But, if only 21 students wanted fruit, how many extra did the cafeteria end up with? ",
+    "output_program": "answer=((33.0+23.0)-21.0)\nprint(answer)",
+    "output_answer": "35",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " While on vacation, Nancy took 49 pictures at the zoo and 8 at the museum. If she later deleted 38 of the pictures, how many pictures from her vacation did she still have? ",
+    "output_program": "answer=((49.0+8.0)-38.0)\nprint(answer)",
+    "output_answer": "19",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A pet shelter had 5 puppies when another 35 were brought in. If 8 puppies a day are adopted, how long would it take for all of them to be adopted? ",
+    "output_program": "answer=((5.0+35.0)/8.0)\nprint(answer)",
+    "output_answer": "5",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Megan's class is going on a field trip to the zoo. If each van can hold 5 people and there are 25 students and 5 adults going, how many vans will they need? ",
+    "output_program": "answer=((5.0+25.0)/5.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Zoe baked 5 brownies, but needed 11 total for her party. If she used 7 cups of flour on each one, how much cups of flour does she still need? ",
+    "output_program": "answer=(7.0*(11.0-5.0))\nprint(answer)",
+    "output_answer": "42",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Isabel had 2 pages of math homework and 4 pages of reading homework. If each page had 5 problems on it, how many problems did she have to complete total? ",
+    "output_program": "answer=(5.0*(2.0+4.0))\nprint(answer)",
+    "output_answer": "30",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Luke was trying to expand his game collection. He bought 2 games from a friend and bought 2 more at a garage sale. If 2 of the games didn't work, how many good games did he end up with? ",
+    "output_program": "answer=((2.0+2.0)-2.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At lunch a waiter had 7 customers and 5 of them didn't leave a tip. If he got $3 each from the ones who did tip, how much money did he earn? ",
+    "output_program": "answer=(3.0*(7.0-5.0))\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " The schools debate team had 28 boys and 4 girls on it. If they were split into groups of 4 how many groups could they make? ",
+    "output_program": "answer=((28.0+4.0)/4.0)\nprint(answer)",
+    "output_answer": "8",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A pet store had 19 siamese cats and 45 house cats. During a sale they sold 56 cats. How many cats do they have left? ",
+    "output_program": "answer=((19.0+45.0)-56.0)\nprint(answer)",
+    "output_answer": "8",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A store had 120 coloring books in stock. They ended up putting them on sale and getting rid of 39 of them. The put the ones they still had onto shelves with 9 on each shelf. How many shelves did they use? ",
+    "output_program": "answer=((120.0-39.0)/9.0)\nprint(answer)",
+    "output_answer": "9",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " In fourth grade there were 4 students at the start of the year. During the year 3 students left and 42 new students came to school. How many students were in fourth grade at the end? ",
+    "output_program": "answer=((4.0+42.0)-3.0)\nprint(answer)",
+    "output_answer": "43",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " April's discount flowers was having a sale where each flower was 6 dollars. If Katie bought 5 roses and 5 daisies, how much did she spend? ",
+    "output_program": "answer=(6.0*(5.0+5.0))\nprint(answer)",
+    "output_answer": "60",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " There were 13 friends playing a video game online when 8 players quit. If each player left had 6 lives, how many lives did they have total? ",
+    "output_program": "answer=(6.0*(13.0-8.0))\nprint(answer)",
+    "output_answer": "30",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " While playing a trivia game, Adam answered 5 questions correct in the first half and 5 questions correct in the second half. If each question was worth 5 points, what was his final score? ",
+    "output_program": "answer=(5.0*(5.0+5.0))\nprint(answer)",
+    "output_answer": "50",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " There were 8 friends playing a video game online when 5 players quit. If each player left had 5 lives, how many lives did they have total? ",
+    "output_program": "answer=(5.0*(8.0-5.0))\nprint(answer)",
+    "output_answer": "15",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A pet store had 78 puppies. In one day they sold 30 of them and put the rest into cages with 8 in each cage. How many cages did they use? ",
+    "output_program": "answer=((78.0-30.0)/8.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Bianca picked 23 carrots from her garden. If she threw out 10 of them and then picked 47 more the next day, how many carrots would she have total? ",
+    "output_program": "answer=((23.0+47.0)-10.0)\nprint(answer)",
+    "output_answer": "60",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Nancy had 101 homework problems. She finished 47 of them but still had 6 pages of problems to do. If each page has the same number of problems on it, how many problems are on each page? ",
+    "output_program": "answer=((101.0-47.0)/6.0)\nprint(answer)",
+    "output_answer": "9",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Tiffany was playing a video game and had 43 lives. In a hard part of the game she lost 14 lives. If she got 27 more lives in the next level, how many lives would she have? ",
+    "output_program": "answer=((43.0+27.0)-14.0)\nprint(answer)",
+    "output_answer": "56",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Roger was putting his spare change into piles. He had 3 piles of quarters and 3 piles of dimes. If each pile had 7 coins in it, how many coins did he have total? ",
+    "output_program": "answer=(7.0*(3.0+3.0))\nprint(answer)",
+    "output_answer": "42",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Will was working as a sacker at a grocery store where he made 8 dollars an hour. On Monday he worked 8 hours and on Tuesday he worked 2 hours. How much money did Will make in those two days? ",
+    "output_program": "answer=(8.0*(8.0+2.0))\nprint(answer)",
+    "output_answer": "80",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Megan baked 71 cupcakes for her school's bake sale. If her brother, Todd, ate 43 of them how many packages could she make if she put 7 cupcake in each package? ",
+    "output_program": "answer=((71.0-43.0)/7.0)\nprint(answer)",
+    "output_answer": "4",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At a restaurant each adult meal costs $2 and kids eat free. If a group of 9 people came in and 2 were kids, how much would it cost for the group to eat? ",
+    "output_program": "answer=(2.0*(9.0-2.0))\nprint(answer)",
+    "output_answer": "14",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Olivia and her mom were picking carrots from their garden. Olivia picked 20 and her mother picked 14. If only 19 of the carrots were good, how many bad carrots did they have? ",
+    "output_program": "answer=((20.0+14.0)-19.0)\nprint(answer)",
+    "output_answer": "15",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " For Halloween Robin scored 23 pieces of candy. She ate 7 pieces the first night and then her sister gave her 21 more pieces. How many pieces of candy does Robin have now? ",
+    "output_program": "answer=((23.0+21.0)-7.0)\nprint(answer)",
+    "output_answer": "37",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Zoe had 42 bottles of water in her fridge. If she drank 25 of them and then bought 30 more, how many bottles would she have? ",
+    "output_program": "answer=((42.0+30.0)-25.0)\nprint(answer)",
+    "output_answer": "47",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Vanessa had 13 music files and 30 video files on her flash drive. If she deleted 10 of the files, how many files were still on her flash drive? ",
+    "output_program": "answer=((13.0+30.0)-10.0)\nprint(answer)",
+    "output_answer": "33",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Kaleb had 39 pieces of clothing to wash. He put 19 of them in one load, but decided to split the rest into 5 equal loads. How many pieces of clothing could go in each of the small loads? ",
+    "output_program": "answer=((39.0-19.0)/5.0)\nprint(answer)",
+    "output_answer": "4",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A store had 50 oranges in a bin. If they threw away 40 of the old ones and put 24 new ones in the bin how many would be in the bin? ",
+    "output_program": "answer=((50.0+24.0)-40.0)\nprint(answer)",
+    "output_answer": "34",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A waiter had 9 tables he was waiting on, with 7 women and 3 men at each table. How many customers total did the waiter have? ",
+    "output_program": "answer=(9.0*(7.0+3.0))\nprint(answer)",
+    "output_answer": "90",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Will was organizing his baseball cards in a binder with 3 on each page. If he had 8 new cards and 10 old cards to put in the binder, how many pages would he use? ",
+    "output_program": "answer=((8.0+10.0)/3.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Dave bought 12 boxes of chocolate candy and gave 5 to his little brother. If each box has 3 pieces inside it, how many pieces did Dave still have? ",
+    "output_program": "answer=(3.0*(12.0-5.0))\nprint(answer)",
+    "output_answer": "21",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Wendy uploaded 45 pictures to Facebook. She put 27 pics into one album and put the rest into 9 different albums. How many pictures were in each album? ",
+    "output_program": "answer=((45.0-27.0)/9.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Frank made 19 dollars mowing lawns over the summer. If he spent 11 dollars buying new mower blades, how many 2 dollar games could he buy with the money he had left? ",
+    "output_program": "answer=((19.0-11.0)/2.0)\nprint(answer)",
+    "output_answer": "4",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " There were 17 girls and 32 boys trying out for the schools basketball team. If only 10 of them got called back, how many students didn't make the cut? ",
+    "output_program": "answer=((17.0+32.0)-10.0)\nprint(answer)",
+    "output_answer": "39",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " For the school bake sale Wendy made pastries. She baked 4 cupcakes and 29 cookies. After the sale she had 24 to take back home. How many pastries did she sell? ",
+    "output_program": "answer=((4.0+29.0)-24.0)\nprint(answer)",
+    "output_answer": "9",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " In fourth grade there were 35 students at the start of the year. During the year 10 students left and 10 new students came to school. How many students were in fourth grade at the end? ",
+    "output_program": "answer=((35.0+10.0)-10.0)\nprint(answer)",
+    "output_answer": "35",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Luke made 9 dollars mowing lawns and 18 dollars weed eating. If he only spent 3 dollar a week, how long would the money last him? ",
+    "output_program": "answer=((9.0+18.0)/3.0)\nprint(answer)",
+    "output_answer": "9",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A pet store had 12 siamese cats and 20 house cats. During a sale they sold 20 cats. How many cats do they have left? ",
+    "output_program": "answer=((12.0+20.0)-20.0)\nprint(answer)",
+    "output_answer": "12",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At the town carnival Oliver rode the ferris wheel 7 times and the bumper cars 3 times. If each ride cost 3 tickets, how many tickets did he use? ",
+    "output_program": "answer=(3.0*(7.0+3.0))\nprint(answer)",
+    "output_answer": "30",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " The cafeteria had 86 apples. For lunch they handed out 30 to students and decided to use the rest to make pies. If each pie takes 8 apples, how many pies could they make? ",
+    "output_program": "answer=((86.0-30.0)/8.0)\nprint(answer)",
+    "output_answer": "7",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At Tom's Restaurant a group with 2 adults and 5 children came in to eat. If each meal cost 8 dollars, how much was the bill? ",
+    "output_program": "answer=(8.0*(2.0+5.0))\nprint(answer)",
+    "output_answer": "56",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At the fair there were 10 people in line for the bumper cars. If 2 of them got tired of waiting and left and 2 more got in line, how many people would be in line? ",
+    "output_program": "answer=((10.0+2.0)-2.0)\nprint(answer)",
+    "output_answer": "10",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " There school's baseball team had 48 new players and 6 returning players. If the coach put them into groups with 6 players in each group, how many groups would there be? ",
+    "output_program": "answer=((48.0+6.0)/6.0)\nprint(answer)",
+    "output_answer": "9",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A chef needs to cook 15 potatoes. He has already cooked 6. If each potato takes 8 minutes to cook, how long will it take him to cook the rest? ",
+    "output_program": "answer=(8.0*(15.0-6.0))\nprint(answer)",
+    "output_answer": "72",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " The cafeteria had 62 apples. For lunch they handed out 8 to students and decided to use the rest to make pies. If each pie takes 9 apples, how many pies could they make? ",
+    "output_program": "answer=((62.0-8.0)/9.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Luke had 47 pieces of clothing to wash. He put 17 of them in one load, but decided to split the rest into 5 equal loads. How many pieces of clothing could go in each of the small loads? ",
+    "output_program": "answer=((47.0-17.0)/5.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A worksheet had 4 problems on it. If a teacher had 9 worksheets to grade and had already graded 5 of them, how many more problems does she have to grade? ",
+    "output_program": "answer=(4.0*(9.0-5.0))\nprint(answer)",
+    "output_answer": "16",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A trivia team had 7 members total, but during a game 2 members didn't show up. If each member that did show up scored 4 points, how many points were scored total? ",
+    "output_program": "answer=(4.0*(7.0-2.0))\nprint(answer)",
+    "output_answer": "20",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At the arcade Cody won 49 tickets. If he spent 25 tickets on a beanie and later won 6 more tickets, how many would he have? ",
+    "output_program": "answer=((49.0+6.0)-25.0)\nprint(answer)",
+    "output_answer": "30",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " While playing at the arcade, Edward won 3 tickets playing 'whack a mole' and 5 tickets playing 'skee ball'. If he was trying to buy candy that cost 4 tickets a piece, how many could he buy? ",
+    "output_program": "answer=((3.0+5.0)/4.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Mike invited 13 friends to a birthday party, but 7 couldn't come. If he wanted to buy enough cupcakes so each person could have exactly 4, how many should he buy? ",
+    "output_program": "answer=(4.0*(13.0-7.0))\nprint(answer)",
+    "output_answer": "24",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Haley's favorite band was holding a concert where tickets were 4 dollars each. Haley bought 3 tickets for herself and her friends and 5 extra tickets in case anyone else wanted to go. How much did she spend? ",
+    "output_program": "answer=(4.0*(3.0+5.0))\nprint(answer)",
+    "output_answer": "32",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " While playing at the arcade, Luke won 2 tickets playing 'whack a mole' and 13 tickets playing 'skee ball'. If he was trying to buy candy that cost 3 tickets a piece, how many could he buy? ",
+    "output_program": "answer=((2.0+13.0)/3.0)\nprint(answer)",
+    "output_answer": "5",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At a restaurant each adult meal costs $7 and kids eat free. If a group of 13 people came in and 9 were kids, how much would it cost for the group to eat? ",
+    "output_program": "answer=(7.0*(13.0-9.0))\nprint(answer)",
+    "output_answer": "28",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A waiter had 21 customers in his section. If 12 of them left and the rest of his tables had 3 people at each table, how many tables did he have? ",
+    "output_program": "answer=((21.0-12.0)/3.0)\nprint(answer)",
+    "output_answer": "3",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Maria bought 2 new chairs and 2 new tables for her house. If she spent 8 minutes on each piece furniture putting it together, how many minutes did it take her to finish? ",
+    "output_program": "answer=(8.0*(2.0+2.0))\nprint(answer)",
+    "output_answer": "32",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " There are 17 students trying out for the school's trivia teams. If 5 of them didn't get picked for the team and the rest were put into 3 groups, how many students would be in each group? ",
+    "output_program": "answer=((17.0-5.0)/3.0)\nprint(answer)",
+    "output_answer": "4",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Will had 83 dollars. If he spent 47 bucks on a new game, how many 4 dollar toys could he buy with the money he had left? ",
+    "output_program": "answer=((83.0-47.0)/4.0)\nprint(answer)",
+    "output_answer": "9",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A waiter had 5 tables he was waiting on, with 5 women and 3 men at each table. How many customers total did the waiter have? ",
+    "output_program": "answer=(5.0*(5.0+3.0))\nprint(answer)",
+    "output_answer": "40",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A pet store has 8 bird cages. If each cage has 2 parrots and 7 parakeets in it, how many birds does the pet store have total? ",
+    "output_program": "answer=(8.0*(2.0+7.0))\nprint(answer)",
+    "output_answer": "72",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A painter needed to paint 11 rooms in a building. Each room takes 7 hours to paint. If he already painted 2 rooms, how much longer will he take to paint the rest? ",
+    "output_program": "answer=(7.0*(11.0-2.0))\nprint(answer)",
+    "output_answer": "63",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Nancy had 80 files on her computer. She deleted 31 of them and put the rest into folders with 7 files in each one. How many folders did Nancy end up with? ",
+    "output_program": "answer=((80.0-31.0)/7.0)\nprint(answer)",
+    "output_answer": "7",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Edward bought 79 tickets at the state fair. He spent 23 tickets at the 'dunk a clown' booth and decided to use the rest on rides. If each ride cost 7 tickets, how many rides could he go on? ",
+    "output_program": "answer=((79.0-23.0)/7.0)\nprint(answer)",
+    "output_answer": "8",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " John was trying to expand his game collection. He bought 21 games from a friend and bought 8 more at a garage sale. If 23 of the games didn't work, how many good games did he end up with? ",
+    "output_program": "answer=((21.0+8.0)-23.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " While on vacation, Megan took 15 pictures at the zoo and 18 at the museum. If she later deleted 31 of the pictures, how many pictures from her vacation did she still have? ",
+    "output_program": "answer=((15.0+18.0)-31.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Oliver was organizing his baseball cards in a binder with 3 on each page. If he had 2 new cards and 10 old cards to put in the binder, how many pages would he use? ",
+    "output_program": "answer=((2.0+10.0)/3.0)\nprint(answer)",
+    "output_answer": "4",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At the town carnival Oliver rode the ferris wheel 5 times and the bumper cars 4 times. If each ride cost 7 tickets, how many tickets did he use? ",
+    "output_program": "answer=(7.0*(5.0+4.0))\nprint(answer)",
+    "output_answer": "63",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Sarah baked 38 cupcakes for her school's bake sale. If her brother, Todd, ate 14 of them how many packages could she make if she put 8 cupcake in each package? ",
+    "output_program": "answer=((38.0-14.0)/8.0)\nprint(answer)",
+    "output_answer": "3",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A store had 5 oranges in a bin. If they threw away 2 of the old ones and put 28 new ones in the bin how many would be in the bin? ",
+    "output_program": "answer=((5.0+28.0)-2.0)\nprint(answer)",
+    "output_answer": "31",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A pet store had 13 siamese cats and 5 house cats. During a sale they sold 10 cats. How many cats do they have left? ",
+    "output_program": "answer=((13.0+5.0)-10.0)\nprint(answer)",
+    "output_answer": "8",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " There were 4 friends playing a video game online when 5 more players joined the game. If each player had 3 lives, how many lives did they have total? ",
+    "output_program": "answer=(3.0*(4.0+5.0))\nprint(answer)",
+    "output_answer": "27",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Isabel baked 39 cupcakes for her school's bake sale. If her brother, Todd, ate 21 of them how many packages could she make if she put 3 cupcake in each package? ",
+    "output_program": "answer=((39.0-21.0)/3.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Oliver had to wash 39 short sleeve shirts and 47 long sleeve shirts before school. If he had only washed 20 of them by the time school started, how many did he not wash? ",
+    "output_program": "answer=((39.0+47.0)-20.0)\nprint(answer)",
+    "output_answer": "66",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Maria had 14 bottles of water in her fridge. If she drank 8 of them and then bought 45 more, how many bottles would she have? ",
+    "output_program": "answer=((14.0+45.0)-8.0)\nprint(answer)",
+    "output_answer": "51",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Bianca picked 39 tulips and 49 roses to make flower bouquets. If she only used 81 of the flowers though, how many extra flowers did Bianca pick? ",
+    "output_program": "answer=((39.0+49.0)-81.0)\nprint(answer)",
+    "output_answer": "7",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Nancy's old washing machine could only wash 9 pieces of clothing at a time. If she had to wash 19 shirts and 8 sweaters how many loads would she have to do? ",
+    "output_program": "answer=((19.0+8.0)/9.0)\nprint(answer)",
+    "output_answer": "3",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Oliver made 35 dollars mowing lawns over the summer. If he spent 7 dollars buying new mower blades, how many 4 dollar games could he buy with the money he had left? ",
+    "output_program": "answer=((35.0-7.0)/4.0)\nprint(answer)",
+    "output_answer": "7",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Paige picked 53 flowers for her friend’s wedding. She was making bouquets with 7 flowers in each one. If 18 of the flowers wilted before the wedding, how many bouquets could she still make? ",
+    "output_program": "answer=((53.0-18.0)/7.0)\nprint(answer)",
+    "output_answer": "5",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At the arcade Dave won 25 tickets. If he spent 22 tickets on a beanie and later won 15 more tickets, how many would he have? ",
+    "output_program": "answer=((25.0+15.0)-22.0)\nprint(answer)",
+    "output_answer": "18",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Kaleb had 34 books. If he sold 17 of them and used the money he earned to buy 7 new books, how many books would Kaleb have? ",
+    "output_program": "answer=((34.0+7.0)-17.0)\nprint(answer)",
+    "output_answer": "24",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " For a birthday party George bought 10 regular sodas and 22 diet sodas. If his fridge would only hold 4 on each shelf, how many shelves would he fill up? ",
+    "output_program": "answer=((10.0+22.0)/4.0)\nprint(answer)",
+    "output_answer": "8",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Roger had 45 dollars in January. By March he had spent 20 dollars. If he got another 46 dollars from his mom, how much money would he have? ",
+    "output_program": "answer=((45.0+46.0)-20.0)\nprint(answer)",
+    "output_answer": "71",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Dave was helping the cafeteria workers pick up lunch trays, but he could only carry 9 trays at a time. If he had to pick up 17 trays from one table and 55 trays from another, how many trips will he make? ",
+    "output_program": "answer=((17.0+55.0)/9.0)\nprint(answer)",
+    "output_answer": "8",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " There are 64 students trying out for the school's trivia teams. If 36 of them didn't get picked for the team and the rest were put into 4 groups, how many students would be in each group? ",
+    "output_program": "answer=((64.0-36.0)/4.0)\nprint(answer)",
+    "output_answer": "7",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Bianca had 45 coloring books. If she gave away 6 of them, but then bought 20 more, how many would she have total? ",
+    "output_program": "answer=((45.0+20.0)-6.0)\nprint(answer)",
+    "output_answer": "59",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Paul had saved up 3 dollars. If he received another 7 dollars for his allowance, how many 5 dollar toys could he buy? ",
+    "output_program": "answer=((3.0+7.0)/5.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At lunch a waiter had 9 customers and 5 of them didn't leave a tip. If he got $8 each from the ones who did tip, how much money did he earn? ",
+    "output_program": "answer=(8.0*(9.0-5.0))\nprint(answer)",
+    "output_answer": "32",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " While shopping for music online, Megan bought 2 country albums and 8 pop albums. Each album came with a lyric sheet and had 7 songs. How many songs did Megan buy total? ",
+    "output_program": "answer=(7.0*(2.0+8.0))\nprint(answer)",
+    "output_answer": "70",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Gwen and her friends were recycling paper for their class. For every 3 pounds they recycled they earned one point. If Gwen recycled 5 pounds and her friends recycled 13 pounds, how many points did they earn? ",
+    "output_program": "answer=((5.0+13.0)/3.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " For a birthday party Jerry bought 41 regular sodas and 22 diet sodas. If his fridge would only hold 9 on each shelf, how many shelves would he fill up? ",
+    "output_program": "answer=((41.0+22.0)/9.0)\nprint(answer)",
+    "output_answer": "7",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Megan was selling her necklaces at a garage sale. She sold 7 bead necklaces and 3 gem stone necklaces. If each necklace cost 9 dollars, how much money did she earn? ",
+    "output_program": "answer=(9.0*(7.0+3.0))\nprint(answer)",
+    "output_answer": "90",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Sam invited 9 friends to a birthday party, but 6 couldn't come. If he wanted to buy enough cupcakes so each person could have exactly 2, how many should he buy? ",
+    "output_program": "answer=(2.0*(9.0-6.0))\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Edward started his own lawn mowing business. In the spring he made 2 dollars mowing lawns and in the summer he made 27 dollars. If he had to spend 5 dollars buying supplies, how much money did he end up with? ",
+    "output_program": "answer=((2.0+27.0)-5.0)\nprint(answer)",
+    "output_answer": "24",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Edward was trying to expand his game collection. He bought 41 games from a friend and bought 14 more at a garage sale. If 31 of the games didn't work, how many good games did he end up with? ",
+    "output_program": "answer=((41.0+14.0)-31.0)\nprint(answer)",
+    "output_answer": "24",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Lana was unboxing some of her old winter clothes. She found 3 boxes of clothing and inside each box there were 3 scarves and 4 mittens. How many pieces of winter clothing did Lana have total? ",
+    "output_program": "answer=(3.0*(3.0+4.0))\nprint(answer)",
+    "output_answer": "21",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A waiter had 6 tables he was waiting on, with 3 women and 5 men at each table. How many customers total did the waiter have? ",
+    "output_program": "answer=(6.0*(3.0+5.0))\nprint(answer)",
+    "output_answer": "48",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Oliver is at the library helping put away books. There are 46 book to put away total but a librarian takes 10 of them and leaves Oliver with the rest. If he can fit 4 books on a shelf, how many shelves will he need? ",
+    "output_program": "answer=((46.0-10.0)/4.0)\nprint(answer)",
+    "output_answer": "9",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " In fourth grade there were 31 students at the start of the year. During the year 5 students left and 11 new students came to school. How many students were in fourth grade at the end? ",
+    "output_program": "answer=((31.0+11.0)-5.0)\nprint(answer)",
+    "output_answer": "37",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " The cafeteria had 50 apples. For lunch they handed out 5 to students and decided to use the rest to make pies. If each pie takes 5 apples, how many pies could they make? ",
+    "output_program": "answer=((50.0-5.0)/5.0)\nprint(answer)",
+    "output_answer": "9",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Luke was putting his spare change into piles. He had 5 piles of quarters and 5 piles of dimes. If each pile had 3 coins in it, how many coins did he have total? ",
+    "output_program": "answer=(3.0*(5.0+5.0))\nprint(answer)",
+    "output_answer": "30",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Emily was planting vegetables in her garden. She started with 41 seeds and planted 29 of them in the big garden and in each of her small gardens put 4 seeds each. How many small gardens did Emily have? ",
+    "output_program": "answer=((41.0-29.0)/4.0)\nprint(answer)",
+    "output_answer": "3",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A magician was selling magic card decks for 2 dollars each. If he started with 5 decks and by the end of the day he had 3 left, how much money did he earn? ",
+    "output_program": "answer=(2.0*(5.0-3.0))\nprint(answer)",
+    "output_answer": "4",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Adam bought 2 boxes of chocolate candy and 5 boxes of caramel candy. If each box has 4 pieces inside it, how much candy did he have total? ",
+    "output_program": "answer=(4.0*(2.0+5.0))\nprint(answer)",
+    "output_answer": "28",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Wendy picked 45 flowers for her friend’s wedding. She was making bouquets with 5 flowers in each one. If 35 of the flowers wilted before the wedding, how many bouquets could she still make? ",
+    "output_program": "answer=((45.0-35.0)/5.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A company invited 24 people to a luncheon, but 10 of them didn't show up. If the tables they had held 7 people each, how many tables do they need? ",
+    "output_program": "answer=((24.0-10.0)/7.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " While shopping for music online, Isabel bought 6 country albums and 2 pop albums. Each album came with a lyric sheet and had 9 songs. How many songs did Isabel buy total? ",
+    "output_program": "answer=(9.0*(6.0+2.0))\nprint(answer)",
+    "output_answer": "72",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Rachel was unboxing some of her old winter clothes. She found 7 boxes of clothing and inside each box there were 3 scarves and 4 mittens. How many pieces of winter clothing did Rachel have total? ",
+    "output_program": "answer=(7.0*(3.0+4.0))\nprint(answer)",
+    "output_answer": "49",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Each chocolate bar in a box cost $3. If a box had 7 bars total and Olivia sold all but 4 bars, how much money would she have made? ",
+    "output_program": "answer=(3.0*(7.0-4.0))\nprint(answer)",
+    "output_answer": "9",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Roger was helping the cafeteria workers pick up lunch trays, but he could only carry 4 trays at a time. If he had to pick up 10 trays from one table and 2 trays from another, how many trips will he make? ",
+    "output_program": "answer=((10.0+2.0)/4.0)\nprint(answer)",
+    "output_answer": "3",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Ned had 15 video games but 6 of them weren't working. If he wanted to sell the working games for $7 each, how much money could he earn? ",
+    "output_program": "answer=(7.0*(15.0-6.0))\nprint(answer)",
+    "output_answer": "63",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Paige had 8 songs on her mp3 player. If she deleted 5 old songs from it and then added 30 new songs, how many songs does she have on her mp3 player? ",
+    "output_program": "answer=((8.0+30.0)-5.0)\nprint(answer)",
+    "output_answer": "33",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Nancy uploaded 51 pictures to Facebook. She put 11 pics into one album and put the rest into 8 different albums. How many pictures were in each album? ",
+    "output_program": "answer=((51.0-11.0)/8.0)\nprint(answer)",
+    "output_answer": "5",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Kaleb had saved up 21 dollars. If he received another 15 dollars for his allowance, how many 6 dollar toys could he buy? ",
+    "output_program": "answer=((21.0+15.0)/6.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " In fourth grade there were 33 students at the start of the year. During the year 18 students left and 14 new students came to school. How many students were in fourth grade at the end? ",
+    "output_program": "answer=((33.0+14.0)-18.0)\nprint(answer)",
+    "output_answer": "29",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Jerry was helping the cafeteria workers pick up lunch trays, but he could only carry 8 trays at a time. If he had to pick up 9 trays from one table and 7 trays from another, how many trips will he make? ",
+    "output_program": "answer=((9.0+7.0)/8.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Emily was planting vegetables in her garden. She started with 42 seeds and planted 36 of them in the big garden and in each of her small gardens put 2 seeds each. How many small gardens did Emily have? ",
+    "output_program": "answer=((42.0-36.0)/2.0)\nprint(answer)",
+    "output_answer": "3",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Faye and her mom were picking carrots from their garden. Faye picked 23 and her mother picked 5. If only 12 of the carrots were good, how many bad carrots did they have? ",
+    "output_program": "answer=((23.0+5.0)-12.0)\nprint(answer)",
+    "output_answer": "16",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Paige had 11 songs on her mp3 player. If she deleted 9 old songs from it and then added 8 new songs, how many songs does she have on her mp3 player? ",
+    "output_program": "answer=((11.0+8.0)-9.0)\nprint(answer)",
+    "output_answer": "10",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Nancy and her mom were picking carrots from their garden. Nancy picked 38 and her mother picked 47. If only 71 of the carrots were good, how many bad carrots did they have? ",
+    "output_program": "answer=((38.0+47.0)-71.0)\nprint(answer)",
+    "output_answer": "14",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Roger is at the library helping put away books. There are 14 book to put away total but a librarian takes 2 of them and leaves Roger with the rest. If he can fit 3 books on a shelf, how many shelves will he need? ",
+    "output_program": "answer=((14.0-2.0)/3.0)\nprint(answer)",
+    "output_answer": "4",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At a restaurant each adult meal costs $8 and kids eat free. If a group of 11 people came in and 2 were kids, how much would it cost for the group to eat? ",
+    "output_program": "answer=(8.0*(11.0-2.0))\nprint(answer)",
+    "output_answer": "72",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Edward earned 4 dollars for each lawn he mowed. If he had 17 lawns to mow, but forgot to mow 9 of them, how much money did he actually earn? ",
+    "output_program": "answer=(4.0*(17.0-9.0))\nprint(answer)",
+    "output_answer": "32",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Isabel uploaded 2 pictures from her phone and 4 from her camera to facebook. If she sorted the pics into 3 different albums with the same amount of pics in each album, how many pictures were in each of the albums? ",
+    "output_program": "answer=((2.0+4.0)/3.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Robin's class is going on a field trip to the zoo. If each van can hold 8 people and there are 22 students and 2 adults going, how many vans will they need? ",
+    "output_program": "answer=((22.0+2.0)/8.0)\nprint(answer)",
+    "output_answer": "3",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A group of 4 friends went into a restaurant. The chef already had 9 chicken wings cooked but cooked 7 more for the group. If they each got the same amount how many would each person get? ",
+    "output_program": "answer=((9.0+7.0)/4.0)\nprint(answer)",
+    "output_answer": "4",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " For Halloween Bianca received 32 pieces of candy. She ate 12 pieces then placed the rest into piles with 5 in each pile. How many piles could she make? ",
+    "output_program": "answer=((32.0-12.0)/5.0)\nprint(answer)",
+    "output_answer": "4",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A pet store has 4 bird cages. If each cage has 8 parrots and 2 parakeets in it, how many birds does the pet store have total? ",
+    "output_program": "answer=(4.0*(8.0+2.0))\nprint(answer)",
+    "output_answer": "40",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " There were 9 girls and 14 boys trying out for the schools basketball team. If only 2 of them got called back, how many students didn't make the cut? ",
+    "output_program": "answer=((9.0+14.0)-2.0)\nprint(answer)",
+    "output_answer": "21",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " The school cafeteria had 17 apples. If they used 2 to make lunch for the students and then bought 23 more, how many apples would they have? ",
+    "output_program": "answer=((17.0+23.0)-2.0)\nprint(answer)",
+    "output_answer": "38",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Chloe baked 7 brownies, but needed 16 total for her party. If she used 6 cups of flour on each one, how much cups of flour does she still need? ",
+    "output_program": "answer=(6.0*(16.0-7.0))\nprint(answer)",
+    "output_answer": "54",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Paige had 27 files on her computer. She deleted 9 of them and put the rest into folders with 6 files in each one. How many folders did Paige end up with? ",
+    "output_program": "answer=((27.0-9.0)/6.0)\nprint(answer)",
+    "output_answer": "3",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Victor was helping the cafeteria workers pick up lunch trays, but he could only carry 7 trays at a time. If he had to pick up 23 trays from one table and 5 trays from another, how many trips will he make? ",
+    "output_program": "answer=((23.0+5.0)/7.0)\nprint(answer)",
+    "output_answer": "4",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At lunch a waiter had 7 customers and 4 of them didn't leave a tip. If he got $9 each from the ones who did tip, how much money did he earn? ",
+    "output_program": "answer=(9.0*(7.0-4.0))\nprint(answer)",
+    "output_answer": "27",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Wendy was playing a video game and had 10 lives. In a hard part of the game she lost 6 lives. If she got 37 more lives in the next level, how many lives would she have? ",
+    "output_program": "answer=((10.0+37.0)-6.0)\nprint(answer)",
+    "output_answer": "41",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " In fourth grade there were 8 students at the start of the year. During the year 5 students left and 8 new students came to school. How many students were in fourth grade at the end? ",
+    "output_program": "answer=((8.0+8.0)-5.0)\nprint(answer)",
+    "output_answer": "11",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " While on vacation, Gwen took 41 pictures at the zoo and 29 at the museum. If she later deleted 15 of the pictures, how many pictures from her vacation did she still have? ",
+    "output_program": "answer=((41.0+29.0)-15.0)\nprint(answer)",
+    "output_answer": "55",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Adam bought 13 boxes of chocolate candy and gave 7 to his little brother. If each box has 6 pieces inside it, how many pieces did Adam still have? ",
+    "output_program": "answer=(6.0*(13.0-7.0))\nprint(answer)",
+    "output_answer": "36",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A painter needed to paint 9 rooms in a building. Each room takes 8 hours to paint. If he already painted 5 rooms, how much longer will he take to paint the rest? ",
+    "output_program": "answer=(8.0*(9.0-5.0))\nprint(answer)",
+    "output_answer": "32",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Kaleb started his own lawn mowing business. In the spring he made 4 dollars mowing lawns and in the summer he made 50 dollars. If he had to spend 4 dollars buying supplies, how much money did he end up with? ",
+    "output_program": "answer=((4.0+50.0)-4.0)\nprint(answer)",
+    "output_answer": "50",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Janet was playing a video game and had 38 lives. In a hard part of the game she lost 16 lives. If she got 32 more lives in the next level, how many lives would she have? ",
+    "output_program": "answer=((38.0+32.0)-16.0)\nprint(answer)",
+    "output_answer": "54",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " John had 33 socks. If he threw away 19 old ones that didn't fit and bought 13 new ones, how many socks would he have? ",
+    "output_program": "answer=((33.0+13.0)-19.0)\nprint(answer)",
+    "output_answer": "27",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Megan picked 19 carrots from her garden. If she threw out 4 of them and then picked 46 more the next day, how many carrots would she have total? ",
+    "output_program": "answer=((19.0+46.0)-4.0)\nprint(answer)",
+    "output_answer": "61",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Wendy uploaded 22 pictures from her phone and 2 from her camera to facebook. If she sorted the pics into 4 different albums with the same amount of pics in each album, how many pictures were in each of the albums? ",
+    "output_program": "answer=((22.0+2.0)/4.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " While on vacation, Haley took 50 pictures at the zoo and 8 at the museum. If she later deleted 38 of the pictures, how many pictures from her vacation did she still have? ",
+    "output_program": "answer=((50.0+8.0)-38.0)\nprint(answer)",
+    "output_answer": "20",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Will made 104 dollars mowing lawns over the summer. If he spent 41 dollars buying new mower blades, how many 9 dollar games could he buy with the money he had left? ",
+    "output_program": "answer=((104.0-41.0)/9.0)\nprint(answer)",
+    "output_answer": "7",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Henry had 3 action figures, but needed 8 total for a complete collection. If each one costs $6, how much money would he need to finish his collection? ",
+    "output_program": "answer=(6.0*(8.0-3.0))\nprint(answer)",
+    "output_answer": "30",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Maria picked 48 carrots from her garden. If she threw out 11 of them and then picked 15 more the next day, how many carrots would she have total? ",
+    "output_program": "answer=((48.0+15.0)-11.0)\nprint(answer)",
+    "output_answer": "52",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Chloe picked 48 carrots from her garden. If she threw out 45 of them and then picked 42 more the next day, how many carrots would she have total? ",
+    "output_program": "answer=((48.0+42.0)-45.0)\nprint(answer)",
+    "output_answer": "45",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At the fair Adam bought 13 tickets. After riding the ferris wheel he had 4 tickets left. If each ticket cost 9 dollars, how much money did Adam spend riding the ferris wheel? ",
+    "output_program": "answer=(9.0*(13.0-4.0))\nprint(answer)",
+    "output_answer": "81",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " In a video game, each enemy defeated gives you 3 points. If a level has 6 enemies total and you destroy all but 2 of them, how many points would you earn? ",
+    "output_program": "answer=(3.0*(6.0-2.0))\nprint(answer)",
+    "output_answer": "12",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Sam had to wash 40 short sleeve shirts and 23 long sleeve shirts before school. If he had only washed 29 of them by the time school started, how many did he not wash? ",
+    "output_program": "answer=((40.0+23.0)-29.0)\nprint(answer)",
+    "output_answer": "34",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A trivia team had 12 members total, but during a game 4 members didn't show up. If each member that did show up scored 8 points, how many points were scored total? ",
+    "output_program": "answer=(8.0*(12.0-4.0))\nprint(answer)",
+    "output_answer": "64",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A group of 3 friends went into a restaurant. The chef already had 8 chicken wings cooked but cooked 10 more for the group. If they each got the same amount how many would each person get? ",
+    "output_program": "answer=((8.0+10.0)/3.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Rachel was playing a video game where she scores 9 points for each treasure she finds. If she found 5 treasures on the first level and 2 on the second, what would her score be? ",
+    "output_program": "answer=(9.0*(5.0+2.0))\nprint(answer)",
+    "output_answer": "63",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A chef needs to cook 16 potatoes. He has already cooked 7. If each potato takes 5 minutes to cook, how long will it take him to cook the rest? ",
+    "output_program": "answer=(5.0*(16.0-7.0))\nprint(answer)",
+    "output_answer": "45",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Zoe had 6 songs on her mp3 player. If she deleted 3 old songs from it and then added 20 new songs, how many songs does she have on her mp3 player? ",
+    "output_program": "answer=((6.0+20.0)-3.0)\nprint(answer)",
+    "output_answer": "23",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Zoe had 15 songs on her mp3 player. If she deleted 8 old songs from it and then added 50 new songs, how many songs does she have on her mp3 player? ",
+    "output_program": "answer=((15.0+50.0)-8.0)\nprint(answer)",
+    "output_answer": "57",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " For Halloween Emily received 5 pieces of candy from neighbors and 13 pieces from her older sister. If she only ate 9 pieces a day, how long would the candy last her? ",
+    "output_program": "answer=((5.0+13.0)/9.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Ned was trying to expand his game collection. He bought 11 games from a friend and bought 22 more at a garage sale. If 19 of the games didn't work, how many good games did he end up with? ",
+    "output_program": "answer=((11.0+22.0)-19.0)\nprint(answer)",
+    "output_answer": "14",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Maria was making baggies of cookies with 8 cookies in each bag. If she had 5 chocolate chip cookies and 19 oatmeal cookies, how many baggies could she make? ",
+    "output_program": "answer=((5.0+19.0)/8.0)\nprint(answer)",
+    "output_answer": "3",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " The school cafeteria had 23 apples. If they used 20 to make lunch for the students and then bought 6 more, how many apples would they have? ",
+    "output_program": "answer=((23.0+6.0)-20.0)\nprint(answer)",
+    "output_answer": "9",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A worksheet had 4 problems on it. If a teacher had 16 worksheets to grade and had already graded 8 of them, how many more problems does she have to grade? ",
+    "output_program": "answer=(4.0*(16.0-8.0))\nprint(answer)",
+    "output_answer": "32",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Luke was organizing his baseball cards in a binder with 3 on each page. If he had 3 new cards and 9 old cards to put in the binder, how many pages would he use? ",
+    "output_program": "answer=((3.0+9.0)/3.0)\nprint(answer)",
+    "output_answer": "4",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Olivia was making baggies of cookies with 9 cookies in each bag. If she had 13 chocolate chip cookies and 41 oatmeal cookies, how many baggies could she make? ",
+    "output_program": "answer=((13.0+41.0)/9.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Sam was collecting cans for recycling. On Saturday he filled 3 bags up and on Sunday he filled 4 more bags. If each bag had 9 cans in it, how many cans did he pick up total? ",
+    "output_program": "answer=(9.0*(3.0+4.0))\nprint(answer)",
+    "output_answer": "63",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Janet picked 4 tulips and 11 roses to make flower bouquets. If she only used 11 of the flowers though, how many extra flowers did Janet pick? ",
+    "output_program": "answer=((4.0+11.0)-11.0)\nprint(answer)",
+    "output_answer": "4",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Haley uploaded 65 pictures to Facebook. She put 17 pics into one album and put the rest into 6 different albums. How many pictures were in each album? ",
+    "output_program": "answer=((65.0-17.0)/6.0)\nprint(answer)",
+    "output_answer": "8",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A pet store has 9 bird cages. If each cage has 2 parrots and 6 parakeets in it, how many birds does the pet store have total? ",
+    "output_program": "answer=(9.0*(2.0+6.0))\nprint(answer)",
+    "output_answer": "72",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " April's discount flowers was having a sale where each flower was 3 dollars. If Emily bought 2 roses and 2 daisies, how much did she spend? ",
+    "output_program": "answer=(3.0*(2.0+2.0))\nprint(answer)",
+    "output_answer": "12",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Sarah had 60 homework problems. She finished 20 of them but still had 5 pages of problems to do. If each page has the same number of problems on it, how many problems are on each page? ",
+    "output_program": "answer=((60.0-20.0)/5.0)\nprint(answer)",
+    "output_answer": "8",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A pet store had 102 puppies. In one day they sold 21 of them and put the rest into cages with 9 in each cage. How many cages did they use? ",
+    "output_program": "answer=((102.0-21.0)/9.0)\nprint(answer)",
+    "output_answer": "9",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A florist had 50 roses. If she sold 15 of them and then later picked 21 more, how many roses would she have? ",
+    "output_program": "answer=((50.0+21.0)-15.0)\nprint(answer)",
+    "output_answer": "56",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A magician was selling magic card decks for 7 dollars each. If he started with 16 decks and by the end of the day he had 8 left, how much money did he earn? ",
+    "output_program": "answer=(7.0*(16.0-8.0))\nprint(answer)",
+    "output_answer": "56",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " There were 16 friends playing a video game online when 7 players quit. If each player left had 8 lives, how many lives did they have total? ",
+    "output_program": "answer=(8.0*(16.0-7.0))\nprint(answer)",
+    "output_answer": "72",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Luke was helping the cafeteria workers pick up lunch trays, but he could only carry 4 trays at a time. If he had to pick up 20 trays from one table and 16 trays from another, how many trips will he make? ",
+    "output_program": "answer=((20.0+16.0)/4.0)\nprint(answer)",
+    "output_answer": "9",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Each chocolate bar in a box cost $4. If a box had 8 bars total and Emily sold all but 3 bars, how much money would she have made? ",
+    "output_program": "answer=(4.0*(8.0-3.0))\nprint(answer)",
+    "output_answer": "20",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A florist had 11 roses. If she sold 2 of them and then later picked 32 more, how many roses would she have? ",
+    "output_program": "answer=((11.0+32.0)-2.0)\nprint(answer)",
+    "output_answer": "41",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Rachel was organizing her book case making sure each of the shelves had exactly 9 books on it. If she had 6 shelves of mystery books and 2 shelves of picture books, how many books did she have total? ",
+    "output_program": "answer=(9.0*(6.0+2.0))\nprint(answer)",
+    "output_answer": "72",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A waiter had 7 tables he was waiting on, with 7 women and 2 men at each table. How many customers total did the waiter have? ",
+    "output_program": "answer=(7.0*(7.0+2.0))\nprint(answer)",
+    "output_answer": "63",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " In a video game, each enemy defeated gives you 5 points. If a level has 8 enemies total and you destroy all but 6 of them, how many points would you earn? ",
+    "output_program": "answer=(5.0*(8.0-6.0))\nprint(answer)",
+    "output_answer": "10",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A pet store has 6 bird cages. If each cage has 6 parrots and 2 parakeets in it, how many birds does the pet store have total? ",
+    "output_program": "answer=(6.0*(6.0+2.0))\nprint(answer)",
+    "output_answer": "48",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " For the school bake sale Carol made 30 cupcakes. If she sold 9 of them and then made 28 more, how many cupcakes would she have? ",
+    "output_program": "answer=((30.0+28.0)-9.0)\nprint(answer)",
+    "output_answer": "49",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " While playing a trivia game, George answered 6 questions correct in the first half and 4 questions correct in the second half. If each question was worth 3 points, what was his final score? ",
+    "output_program": "answer=(3.0*(6.0+4.0))\nprint(answer)",
+    "output_answer": "30",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Emily was playing a trivia game. In the first round she scored 16 points and in the second round she scored 33 points. In the last round she lost 48 points. How many points did she have at the end of the game? ",
+    "output_program": "answer=((16.0+33.0)-48.0)\nprint(answer)",
+    "output_answer": "1",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Gwen had 18 math problems and 11 science problems for homework. If she finished 24 of the problems at school, how many problems did she have to do for homework? ",
+    "output_program": "answer=((18.0+11.0)-24.0)\nprint(answer)",
+    "output_answer": "5",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " In a video game, each enemy defeated gives you 8 points. If a level has 7 enemies total and you destroy all but 2 of them, how many points would you earn? ",
+    "output_program": "answer=(8.0*(7.0-2.0))\nprint(answer)",
+    "output_answer": "40",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A worksheet had 7 problems on it. If a teacher had 17 worksheets to grade and had already graded 8 of them, how many more problems does she have to grade? ",
+    "output_program": "answer=(7.0*(17.0-8.0))\nprint(answer)",
+    "output_answer": "63",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Kaleb was selling his old games. He started out with 76 but sold 46 of them. He packed the rest up putting 5 games into each box. How many boxes did he have to use? ",
+    "output_program": "answer=((76.0-46.0)/5.0)\nprint(answer)",
+    "output_answer": "6",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Rachel bought 7 new chairs and 3 new tables for her house. If she spent 4 minutes on each piece furniture putting it together, how many minutes did it take her to finish? ",
+    "output_program": "answer=(4.0*(7.0+3.0))\nprint(answer)",
+    "output_answer": "40",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Bianca earned 5 points for each bag of cans she recycled. If she had 17 bags, but didn't recycle 8 of them, how many points would she have earned? ",
+    "output_program": "answer=(5.0*(17.0-8.0))\nprint(answer)",
+    "output_answer": "45",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " At the fair Kaleb bought 6 tickets. After riding the ferris wheel he had 3 tickets left. If each ticket cost 9 dollars, how much money did Kaleb spend riding the ferris wheel? ",
+    "output_program": "answer=(9.0*(6.0-3.0))\nprint(answer)",
+    "output_answer": "27",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Bianca was organizing her book case making sure each of the shelves had exactly 8 books on it. If she had 5 shelves of mystery books and 4 shelves of picture books, how many books did she have total? ",
+    "output_program": "answer=(8.0*(5.0+4.0))\nprint(answer)",
+    "output_answer": "72",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Faye had 34 coloring books. If she gave away 3 of them, but then bought 48 more, how many would she have total? ",
+    "output_program": "answer=((34.0+48.0)-3.0)\nprint(answer)",
+    "output_answer": "79",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A chef needs to cook 15 potatoes. He has already cooked 8. If each potato takes 9 minutes to cook, how long will it take him to cook the rest? ",
+    "output_program": "answer=(9.0*(15.0-8.0))\nprint(answer)",
+    "output_answer": "63",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " In a video game, each enemy defeated gives you 9 points. If a level has 11 enemies total and you destroy all but 3 of them, how many points would you earn? ",
+    "output_program": "answer=(9.0*(11.0-3.0))\nprint(answer)",
+    "output_answer": "72",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Mike had 15 video games but 9 of them weren't working. If he wanted to sell the working games for $5 each, how much money could he earn? ",
+    "output_program": "answer=(5.0*(15.0-9.0))\nprint(answer)",
+    "output_answer": "30",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Lana picked 36 tulips and 37 roses to make flower bouquets. If she only used 70 of the flowers though, how many extra flowers did Lana pick? ",
+    "output_program": "answer=((36.0+37.0)-70.0)\nprint(answer)",
+    "output_answer": "3",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Mike made 42 dollars mowing lawns over the summer. If he spent 10 dollars buying new mower blades, how many 8 dollar games could he buy with the money he had left? ",
+    "output_program": "answer=((42.0-10.0)/8.0)\nprint(answer)",
+    "output_answer": "4",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Gwen earned 8 points for each bag of cans she recycled. If she had 4 bags, but didn't recycle 2 of them, how many points would she have earned? ",
+    "output_program": "answer=(8.0*(4.0-2.0))\nprint(answer)",
+    "output_answer": "16",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " While playing at the arcade, Ned won 26 tickets playing 'whack a mole' and 19 tickets playing 'skee ball'. If he was trying to buy candy that cost 9 tickets a piece, how many could he buy? ",
+    "output_program": "answer=((26.0+19.0)/9.0)\nprint(answer)",
+    "output_answer": "5",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " For a birthday party Cody bought 4 regular sodas and 44 diet sodas. If his fridge would only hold 6 on each shelf, how many shelves would he fill up? ",
+    "output_program": "answer=((4.0+44.0)/6.0)\nprint(answer)",
+    "output_answer": "8",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Frank was collecting cans for recycling. On Saturday he filled 5 bags up and on Sunday he filled 3 more bags. If each bag had 5 cans in it, how many cans did he pick up total? ",
+    "output_program": "answer=(5.0*(5.0+3.0))\nprint(answer)",
+    "output_answer": "40",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Edward was selling his old games. He started out with 35 but sold 19 of them. He packed the rest up putting 8 games into each box. How many boxes did he have to use? ",
+    "output_program": "answer=((35.0-19.0)/8.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " A store had 40 coloring books in stock. They ended up putting them on sale and getting rid of 20 of them. The put the ones they still had onto shelves with 4 on each shelf. How many shelves did they use? ",
+    "output_program": "answer=((40.0-20.0)/4.0)\nprint(answer)",
+    "output_answer": "5",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Jerry made 14 dollars mowing lawns and 31 dollars weed eating. If he only spent 5 dollar a week, how long would the money last him? ",
+    "output_program": "answer=((14.0+31.0)/5.0)\nprint(answer)",
+    "output_answer": "9",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Nancy picked 12 carrots from her garden. If she threw out 2 of them and then picked 21 more the next day, how many carrots would she have total? ",
+    "output_program": "answer=((12.0+21.0)-2.0)\nprint(answer)",
+    "output_answer": "31",
+    "split": "train",
+    "dataset": "multiarith"
+  },
+  {
+    "input": " Amy had 4 music files and 21 video files on her flash drive. If she deleted 23 of the files, how many files were still on her flash drive? ",
+    "output_program": "answer=((4.0+21.0)-23.0)\nprint(answer)",
+    "output_answer": "2",
+    "split": "train",
+    "dataset": "multiarith"
+  }
+]
