@@ -1,4 +1,4 @@
-# PST: Peer Self-Training — Submission Package
+# PST: Peer-Predictive Self-Training
 
 This package contains the PST source code, trained LoRA adapters, and the three datasets used in the paper.
 
